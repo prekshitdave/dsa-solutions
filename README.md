@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/prekshitdave/dsa-solutions/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/prekshitdave/dsa-solutions/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/prekshitdave/dsa-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/prekshitdave/dsa-solutions/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/prekshitdave/dsa-solutions/tree/master/0061-rotate-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prekshitdave/dsa-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 ## Math
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/prekshitdave/dsa-solutions/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/prekshitdave/dsa-solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/prekshitdave/dsa-solutions/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/prekshitdave/dsa-solutions/tree/master/0042-trapping-rain-water) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/prekshitdave/dsa-solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Breadth-First Search
 |  |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/prekshitdave/dsa-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/prekshitdave/dsa-solutions/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/prekshitdave/dsa-solutions/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/prekshitdave/dsa-solutions/tree/master/0042-trapping-rain-water) |
 ## Greedy
 |  |
 | ------- |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/prekshitdave/dsa-solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/prekshitdave/dsa-solutions/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/prekshitdave/dsa-solutions/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -230,4 +234,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/prekshitdave/dsa-solutions/tree/master/0037-sudoku-solver) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/prekshitdave/dsa-solutions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
